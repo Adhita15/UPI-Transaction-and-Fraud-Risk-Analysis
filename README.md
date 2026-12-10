@@ -21,9 +21,9 @@ This project explores UPI Transactions and Risk of fraud with the use of dataset
 
 * **Fraud Risk Analysis**: Overall fraudulent transaction rate is 0.19% (480 transactions) with ₹7.20 Lakhs (₹719.63K) in fraud exposure. Kotak Bank had the highest fraud flag rate (0.25%), while Grocery (94 flags) and P2P (206 flags) had the highest fraud counts.
 
-<![Executive Summary](<Screenshot Pg1 Executive Summary.png>)>
-<![Failure Breakdown](<Screenshot Pg2 Failure Breakdown.png>)>
-<![Fraud Risk Analysis](<Screenshot Pg3 Fraud Risk Analysis.png>)>
+![Executive Summary](<Screenshot Pg1 Executive Summary.png>)
+![Failure Breakdown](<Screenshot Pg2 Failure Breakdown.png>)
+![Fraud Risk Analysis](<Screenshot Pg3 Fraud Risk Analysis.png>)
 
 ## Tools Used
 
